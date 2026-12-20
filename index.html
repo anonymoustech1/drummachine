@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111214">
+    <title>Pulse — Drum Machine</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="machine">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Pulse home"><span class="brand-mark">P</span><span>HEART-BEAT</span></a>
+        <div class="topbar-note"><span class="live-dot"></span> BROWSER DRUM MACHINE</div>
+        <button class="text-button" id="randomize" type="button"><span aria-hidden="true">⤨</span> RANDOMIZE</button>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">01 / MAKE A BEAT</p>
+          <h1 id="page-title">Find your <span>rhythm.</span></h1>
+          <p class="subtitle">A little groove goes a long way. Tap in a pattern and press play.</p>
+        </div>
+        <div class="pattern-badge"><span class="badge-icon">▦</span><span><b>PATTERN A</b><small>16 STEP SEQUENCER</small></span></div>
+      </section>
+
+      <section class="transport" aria-label="Playback controls">
+        <div class="play-controls">
+          <button class="play-button" id="play" type="button" aria-label="Play pattern"><span class="play-icon">▶</span></button>
+          <button class="stop-button" id="stop" type="button" aria-label="Stop playback"><span></span></button>
+          <div class="transport-label"><strong id="transport-status">READY TO PLAY</strong><small>YOUR LOOP · 1 BAR</small></div>
+        </div>
+        <div class="tempo-control">
+          <label for="tempo">TEMPO</label>
+          <div class="tempo-readout"><output id="tempo-value" for="tempo">112</output><span>BPM</span></div>
+          <input id="tempo" type="range" min="60" max="180" value="112" aria-label="Tempo in beats per minute">
+        </div>
+      </section>
+
+      <section class="sequencer" aria-label="Drum step sequencer">
+        <div class="grid-head">
+          <div class="sound-heading">SOUND</div>
+          <div class="step-numbers" id="step-numbers" aria-hidden="true"></div>
+        </div>
+        <div id="tracks"></div>
+        <div class="grid-footer">
+          <span><i class="legend-dot"></i> ACTIVE STEP</span>
+          <span>16 STEPS <b>·</b> 4 SOUNDS</span>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div><span class="footer-symbol">◉</span> MADE FOR THE LOVE OF A GOOD BEAT</div>
+        <div>TIP: CLICK A PAD TO PREVIEW IT</div>
+      </footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
